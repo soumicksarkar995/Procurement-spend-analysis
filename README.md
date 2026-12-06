@@ -1,5 +1,7 @@
 # 📊 Procurement Analytics Dashboard (Power BI)
 
+Portfolio note: This dashboard uses synthetic/demo data. Spend, budget, supplier performance, delivery, and savings figures are illustrative and do not represent real company or supplier outcomes.
+
 ## 🚀 Project Overview  
 This project presents an interactive **Procurement Analytics Dashboard** built using **Power BI**.  
 It provides deep insights into procurement spending, supplier performance, budget control, and risk optimization.
@@ -29,7 +31,7 @@ The dashboard helps organizations improve **cost efficiency, supplier performanc
 
 ### 💰 Budget & Cost Control
 - Budget variance: **-25.90M**  
-- Budget variance %: **-4.37%**  
+- Budget variance %: **-437%**  
 - Monthly comparison of budget vs actual spend  
 - Product category-wise budget variance  
 
@@ -61,7 +63,7 @@ The dashboard helps organizations improve **cost efficiency, supplier performanc
 ---
 
 ## 📷 Dashboard Preview  
-_Add your screenshots here after uploading to GitHub_
+![Procurement dashboard overview](Screenshot%202026-04-15%20114625.png)
 
 ---
 
